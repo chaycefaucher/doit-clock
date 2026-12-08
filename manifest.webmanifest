@@ -1,0 +1,25 @@
+{
+  "name": "明动番茄钟",
+  "short_name": "明动番茄",
+  "description": "工位专注、防久坐饮水与日常习惯打卡系统",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1C1C1E",
+  "theme_color": "#F6F6F8",
+  "icons": [
+    {
+      "src": "./apple-touch-icon.png",
+      "sizes": "256x256",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
