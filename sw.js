@@ -1,4 +1,4 @@
-const CACHE_NAME = "mingdong-focus-pwa-v0.4.0";
+const CACHE_NAME = "mingdong-focus-pwa-v0.5.1";
 const CORE_ASSETS = ["./", "./index.html", "./manifest.webmanifest", "./apple-touch-icon.png"];
 
 self.addEventListener("install", (event) => {
